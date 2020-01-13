@@ -1,3 +1,9 @@
+##
+| [⌂](https://github.com/SkyhawkXava/fritzco/wiki)
+| [☰](https://github.com/SkyhawkXava/fritzco/wiki/%5BDE%5D-0.-Inhaltsverzeichnis) 
+| [◁](https://github.com/SkyhawkXava/fritzco/wiki/%5BDE%5D-1.-Was-ist-%22fritzco%22%3F) 
+| [▷](https://github.com/SkyhawkXava/fritzco/wiki/%5BDE%5D-3.-Konfiguration) |
+
 # Vorbemerkung/Voraussetzungen
 Als Basis dient ein Webserver. Dieser kann entwieder auf einem separaten Server laufen oder mittels freetz auf der FRITZ!Box selber.
 Es wird somit vorausgesetzt, dass bereits ein Webserver mit PHP zur Verfügung steht.
