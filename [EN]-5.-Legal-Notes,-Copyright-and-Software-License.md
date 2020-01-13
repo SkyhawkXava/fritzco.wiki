@@ -8,9 +8,9 @@ Unless otherwise stated, all trademarks on this website are protected by tradema
 * Microsoft, Windows, Internet Information Services (IIS) and their logos are registered trademarks or trademarks of Microsoft Corporation in the United States and / or other countries.
 
 # Copyright
-(c) 2013-2015 Till Steinbach (author, first version and processing).  
-(c) 2013-2015 Christian Bartsch (co-author, processing).  
-(c) 2020 SkyhawkXava (co-author, processing).
+© 2013-2015 Till Steinbach (author, first version and processing).  
+© 2013-2015 Christian Bartsch (co-author, processing).  
+© 2020 SkyhawkXava (co-author, processing).
 
 # Software Licence
 This software is licensed under the GNU General Public License (GPL) Version 2. It can be accessed and viewed at the following link:
