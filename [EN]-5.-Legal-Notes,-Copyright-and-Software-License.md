@@ -4,7 +4,7 @@ The software comes without any guarantee. Use at your own risk. Please make a ba
 Unless otherwise stated, all trademarks on this website are protected by trademark law. All brands are the property of their respective owners. The **fritzco** development team has no rights or claims to the brand names used. The mention of brand names and protected trademarks is only descriptive. The brands mentioned are in no partnership, cooperation or connection to the developers of **fritzco**.
 * Apache and its logo are trademarks of The Apache Software Foundation.
 * Cisco and its logos are registered trademarks of Cisco Systems, Inc. in the United States and / or other countries.
-* FRITZ! und FRITZ!Box sind Marken of AVM Computersysteme Vertriebs GmbH.
+* FRITZ! und FRITZ!Box are trademarks of AVM Computersysteme Vertriebs GmbH.
 * Microsoft, Windows, Internet Information Services (IIS) and their logos are registered trademarks or trademarks of Microsoft Corporation in the United States and / or other countries.
 
 # Copyright
