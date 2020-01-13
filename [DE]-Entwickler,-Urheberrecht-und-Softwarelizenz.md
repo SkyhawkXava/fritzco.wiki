@@ -4,7 +4,9 @@
 * **SkyhawkXava** – Weiterenticklung im Fork; Status: aktiv.
 
 # Urheberrecht
-(c) 2013 Till Steinbach.
+(c) 2013-2015 Till Steinbach (Autor, Urheber Erstfassung und Bearbeitung).  
+(c) 2013-2015 Christian Bartsch (Co-Autor, Bearbeitung).  
+(c) 2020 SkyhawkXava (Co-Autor, Bearbeitung).
 
 # Softwarelizenz
 Diese Software ist unter der GNU General Public License (GPL) Version 2 lizensiert. Sie kann unter folgendem Link abgerufen und eingesehen werden:
