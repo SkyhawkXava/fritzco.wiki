@@ -4,7 +4,6 @@
 | [◁](https://github.com/SkyhawkXava/fritzco/wiki/%5BDE%5D-2.-Installation) 
 | [▷](https://github.com/SkyhawkXava/fritzco/wiki/%5BDE%5D-4.-Unterst%C3%BCtzung) |
 
-
 # Konfiguration
 Die Konfiguration erfolgt über Dateien. Diese liegen im Unterordner `./config/`. Dabei gibt es eine generelle, modulübergreifende Konfigurationsdatei sowie für jedes Modul eine seperate mit den modulspezifischen Einstellungen.
 ## `general.config.inc.php`
