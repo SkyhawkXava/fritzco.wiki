@@ -2,7 +2,7 @@
 | [⌂](https://github.com/SkyhawkXava/fritzco/wiki)
 | [☰](https://github.com/SkyhawkXava/fritzco/wiki/%5BDE%5D-0.-Inhaltsverzeichnis) 
 | [◁](https://github.com/SkyhawkXava/fritzco/wiki/%5BDE%5D-0.-Inhaltsverzeichnis) 
-| [▷](https://github.com/SkyhawkXava/fritzco/wiki/%5BDE%5D-2.-Installation) |
+| [▷](https://github.com/SkyhawkXava/fritzco/wiki/%5BEN%5D-2.-Installation) |
 
 
 # 1. What is "fritzco"?
