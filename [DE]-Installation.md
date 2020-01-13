@@ -1,6 +1,11 @@
 # Vorbemerkung/Voraussetzungen
 Als Basis dient ein Webserver. Dieser kann entwieder auf einem separaten Server laufen oder mittels freetz auf der FRITZ!Box selber.
 Es wird somit vorausgesetzt, dass bereits ein Webserver mit PHP zur Verfügung steht.
+
+## Systemvoraussetzungen:
+* Standalone Webserver ("Apache 2", "Microsoft IIS") oder "freetz" auf der FRITZ!Box.
+* PHP Version 5.3 oder höher mit den Erweiterungen/Modulen `libcurl` und `mbstring`.
+
 ## Webserver
 Die Praxis hat gezeigt, dass sowohl der "Apache 2" als auch der "Microsoft IIS" geeignet sind.
 ## PHP
@@ -9,7 +14,6 @@ Die Praxis hat gezeigt, dass sowohl der "Apache 2" als auch der "Microsoft IIS" 
 **fritzco** benötigt folgende Erweiterungen/Module:
 * [`php-curl/libcurl`](https://www.php.net/manual/de/book.curl.php) (cURL, URL Request Library/URL transfer library/Client for URLs)
 * [`mbstring`](https://www.php.net/manual/de/book.mbstring.php) (Multibyte String)
-
 
 # Installation
 1. Download aus dem Repositority.
