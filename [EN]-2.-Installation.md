@@ -5,14 +5,14 @@
 | [▷](https://github.com/SkyhawkXava/fritzco/wiki/%5BEN%5D-3.-Configuration) |
 
 
-[2.1 Preliminary remarks / Requirements](#21-vorbemerkungvoraussetzungen)  
-[2.2 System Requirements](#22-systemvoraussetzungen)  
+[2.1 Preliminary remarks / Requirements](#21-preliminary-remarks--requirements)  
+[2.2 System Requirements](#22-system-requirements)  
 [2.2.1 Webserver](#221-webserver)  
 [2.2.2 PHP](#222-php)  
 [2.3 Installation](#23-installation)  
 [2.3.1 Linux & Co.](#231-linux--co)  
 [2.3.2 Microsoft Windows und IIS](#232-microsoft-windows-und-iis)  
-[2.4 Adjustment of the configuration file `SEPXXXXXXXXXXX.cnf.xml`](#24-anpassung-der-konfigurationsdatei-sepxxxxxxxxxxxcnf)
+[2.4 Adjustment of the configuration file `SEPXXXXXXXXXXX.cnf.xml`](#24-adjustment-of-the-configuration-file-sepxxxxxxxxxxxcnfxml)
 
 # 2.1 Preliminary remarks / Requirements
 A web server serves as the basis. This can either run on a separate server or using freetz on the FRITZ!Box itself.
@@ -103,7 +103,7 @@ Practice has shown that both "Apache 2" and "Microsoft IIS" are suitable.
 **Note:** For use on a "Windows" server with "IIS" ("Internet Information Services") "PHP" must be added as a "handler" and the necessary modules activated.
 
 1.  Download the current "PHP" files as "NonThreadSafe":  
-    *   [Download: [https://windows.php.net/download/](https://windows.php.net/download/)
+    *   Download: [https://windows.php.net/download/](https://windows.php.net/download/)
 
 1.  Create a new folder under `%programfiles%\PHP`.
 
@@ -123,8 +123,8 @@ Practice has shown that both "Apache 2" and "Microsoft IIS" are suitable.
 
 1.  Add or uncomment the following parameters and save as `php.ini` under `%programfiles%\PHP`:
     *   line 589: `error_log = syslog` (Can be removed in productive operation.)
-    *   line 915: `extension="%programfiles%\PHP\ext\php_curl.dll"`
-    *   line 924: `extension="%programfiles%\PHP\ext\php_mbstring.dll"`
+    *   line 915: `extension = "%programfiles%\PHP\ext\php_curl.dll"`
+    *   line 924: `extension = "%programfiles%\PHP\ext\php_mbstring.dll"`
 
 1.  Create a test file in the web server root directory under `C:\inetpub\wwwroot` as `test.php` with the following content:
 
