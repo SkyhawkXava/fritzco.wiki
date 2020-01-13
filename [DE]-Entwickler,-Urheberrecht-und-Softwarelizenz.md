@@ -1,7 +1,7 @@
 # Entwickler
-* **Till Steinbach** – Inhaber des Copyrights; Projektinitiator; Status: nicht mehr aktiv.
+* **Till Steinbach** – Projektinitiator; Projektbereuung von November 2013 bis Dezember 2019; Status: nicht mehr aktiv, hat die Entwicklung eingestellt.
 * **Christian Bartsch** – Mitentwickler; Status: unbekannt.
-* **SkyhawkXava** – Weiterenticklung im Fork; Status: aktiv.
+* **SkyhawkXava** – Projektbetreuung seit Januar 2020, Weiterenticklung; Status: aktiv.
 
 # Urheberrecht
 (c) 2013-2015 Till Steinbach (Autor, Urheber Erstfassung und Bearbeitung).  
