@@ -8,8 +8,8 @@
 * PHP Version 5.3 oder höher mit den Erweiterungen/Modulen `libcurl` und `mbstring`.
 
 ## Rechtliche Hinweise
-(c) 2013-2015 Till Steinbach (Autor, Urheber Erstfassung und Bearbeitung).
-(c) 2013-2015 Christian Bartsch (Co-Autor, Bearbeitung)
+(c) 2013-2015 Till Steinbach (Autor, Urheber Erstfassung und Bearbeitung).  
+(c) 2013-2015 Christian Bartsch (Co-Autor, Bearbeitung).  
 (c) 2020 SkyhawkXava (Co-Autor, Bearbeitung)
 
 Die Software kommt ohne jegliche Gewährleistung. Die Verwendung geschieht auf eigene Gefahr. Bitte erstellen Sie vor der Installation bzw. vor der Verwendung der Software dringend eine Sicherheitskopie Ihrer Daten.
@@ -27,9 +27,9 @@ Soweit nicht anders angegeben, sind alle Markenzeichen auf dieser Website marken
 
 
 ## Legal Notes
-(c) 2013-2015 Till Steinbach (author, first version and processing).
-(c) 2013-2015 Christian Bartsch (co-author, processing)
-(c) 2020 SkyhawkXava (co-author, processing)
+(c) 2013-2015 Till Steinbach (author, first version and processing).  
+(c) 2013-2015 Christian Bartsch (co-author, processing).  
+(c) 2020 SkyhawkXava (co-author, processing).
 
 The software comes without any guarantee. Use at your own risk. Please make a backup copy of your data before installing or using the software.
 
