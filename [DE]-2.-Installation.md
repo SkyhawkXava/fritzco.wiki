@@ -7,7 +7,7 @@
 [2.3 Installation](#23-installation)  
 [2.3.1 Linux & Co.](#231-linux--co)  
 [2.3.2 Microsoft Windows und IIS](#232-microsoft-windows-und-iis)  
-[2.4 Anpassung der Konfigurationsdatei `SEPXXXXXXXXXXX.cnf`](#24-anpassung-der-konfigurationsdatei-sepxxxxxxxxxxxcnf)
+[2.4 Anpassung der Konfigurationsdatei `SEPXXXXXXXXXXX.cnf.xml`](#24-anpassung-der-konfigurationsdatei-sepxxxxxxxxxxxcnfxml)
 
 # 2.1 Vorbemerkung/Voraussetzungen
 Als Basis dient ein Webserver. Dieser kann entwieder auf einem separaten Server laufen oder mittels freetz auf der FRITZ!Box selber.
@@ -90,17 +90,17 @@ und diese ggf. nachinstallieren und ggf. aktivieren.
 
 1.  Konfiguration in den Konfigurationsdateien im Unterordner `./config/` vornehmen.
 
-1.  Die Konfiguratonsdatei `SEPXXXXXXXXXXX.cnf` des Telefons auf dem TFTP-Server wie weiter unten beschrieben anpassen.
+1.  Die Konfiguratonsdatei `SEPXXXXXXXXXXX.cnf.xml` des Telefons auf dem TFTP-Server wie weiter unten beschrieben anpassen.
 
 ### 2.3.2 Microsoft Windows und IIS
-**Hinweis:** Zur Verwendung auf einem "Windows"-Server mit "IIS" ("Internet Informationsdienste") muss "PHP" als "Handler" hinzugefügt und die nötigen Module aktiviert werden.
+*Hinweis:* Zur Verwendung auf einem "Windows"-Server mit "IIS" ("Internet Informationsdienste") muss "PHP" als "Handler" hinzugefügt und die nötigen Module aktiviert werden.
 
 1.  Download der aktuellen "PHP"-Dateien als "NonThreadSafe":  
-    *   [Download: [https://windows.php.net/download/](https://windows.php.net/download/)
+    *   Download: [https://windows.php.net/download/](https://windows.php.net/download/)
 
-1.  Erstellen eines neuen Ordners unter `C:\Program Files\PHP`.
+1.  Erstellen eines neuen Ordners unter `%programfiles%\PHP`.
 
-1.  Entpacken der zuvor heruntergeladenen "PHP"-Dateien in den neu erstellten Ordner `C:\Program Files\PHP`.
+1.  Entpacken der zuvor heruntergeladenen "PHP"-Dateien in den neu erstellten Ordner `%programfiles%\PHP`.
 
 1.  Öffnen des "Internet Informationsdienste (IIS)"-Managers und Aufrufen des lokalen Servers.
 
@@ -109,26 +109,26 @@ und diese ggf. nachinstallieren und ggf. aktivieren.
 1.  Konfiguration für "PHP":
     -    Anforderungspfad: `*.php`
     -    Modul: `FastCgiModule`
-    -    Ausführbare Datei: `C:\Program Files\PHP\php-cgi.exe`
+    -    Ausführbare Datei: `%programfiles%\PHP\php-cgi.exe`
     -    Name: `PHPFastCGI`
 
-1.  Öffnen des Ordners `C:\Program Files\PHP` und Bearbeiten der Datei `php.ini-production` in einem Editor (z. B: mit "Notepad++").
+1.  Öffnen des Ordners `%programfiles%\PHP` und Bearbeiten der Datei `php.ini-production` in einem Editor (z. B: mit "Notepad++").
 
 1.  Hinzufügen bzw. entkommentieren der folgenden Parameter und speichern als `php.ini` unter `C:\Program Files\PHP`:
-    -   Zeile 589: `error_log = syslog` (Kann im Produktivbetrieb wieder entfernt werden.)
-    -   Zeile 915: `extension="C:\Program Files\PHP\ext\php_curl.dll"`
-    -   Zeile 924: `extension="C:\Program Files\PHP\ext\php_mbstring.dll"`
+    *   Zeile 589: `error_log = syslog` (Kann im Produktivbetrieb wieder entfernt werden.)
+    *   Zeile 915: `extension = "%programfiles%\PHP\ext\php_curl.dll"`
+    *   Zeile 924: `extension = "%programfiles%\PHP\ext\php_mbstring.dll"`
 
-1.  Erstellen einer Testdatei im Webserver Root Verzeichnis unter `C:\inetpub\wwwroot` als `test.php` mit dem Inhalt:
+1.  Erstellen einer Testdatei Root Verzeichnis des IIS-Webservers unter `C:\inetpub\wwwroot` als `test.php` mit dem Inhalt:
 
         <?php
             phpinfo();
         ?>
 
-1.  Aufrufen der zuvor erstellen `test.php` Datei in einem beliebigen Webbrowser mittels `http://localhost/test.php` und prüfen ob die nötigen Module `libcurl` und `mbstring` aktiviert sind.
+1.  Aufrufen der zuvor erstellen Datei `test.php` mit einem beliebigen Webbrowser mittels `http://localhost/test.php` und prüfen ob die nötigen Module `libcurl` und `mbstring` aktiviert sind.
 
 1.  Aktuelles Release von **fritzco** von  
-    [https://github.com/SkyhawkXava/fritzco/releases/](https://github.com/SkyhawkXava/fritzco/releases/)
+    [https://github.com/SkyhawkXava/fritzco/releases/](https://github.com/SkyhawkXava/fritzco/releases/)  
     herunterladen und (beispielsweise im Homeverzeichnis `~`) speichern.
 
 1.  Entpacken der **fritzco**-Zip-Datei in das Webserver-Root-Verzeichnis unter `C:\inetpub\wwwroot`.
@@ -137,9 +137,9 @@ und diese ggf. nachinstallieren und ggf. aktivieren.
 
 1.  Konfiguration in den Konfigurationsdateien im Unterordner `./config/` vornehmen.
 
-1.  Die Konfiguratonsdatei `SEPXXXXXXXXXXX.cnf` des Telefons auf dem TFTP-Server wie weiter unten beschrieben anpassen.
+1.  Die Konfiguratonsdatei `SEPXXXXXXXXXXX.cnf.xml` des Telefons auf dem TFTP-Server wie weiter unten beschrieben anpassen.
 
-## 2.4 Anpassung der Konfigurationsdatei `SEPXXXXXXXXXXX.cnf`
+## 2.4 Anpassung der Konfigurationsdatei `SEPXXXXXXXXXXX.cnf.xml`
 Folgendes in die Konfigurationsdatei `SEPXXXXXXXXXXX.cnf.xml` des Telefons auf dem TFTP-Server hinzufügen:
 
     <phoneServices>
