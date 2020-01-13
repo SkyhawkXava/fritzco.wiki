@@ -1,7 +1,7 @@
 ##
 | [⌂](https://github.com/SkyhawkXava/fritzco/wiki)
 | [☰](https://github.com/SkyhawkXava/fritzco/wiki/%5BDE%5D-0.-Inhaltsverzeichnis) 
-| [◁]((https://github.com/SkyhawkXava/fritzco/wiki/%5BDE%5D-4.-Unterst%C3%BCtzung) 
+| [◁](https://github.com/SkyhawkXava/fritzco/wiki/%5BDE%5D-4.-Unterst%C3%BCtzung) 
 | ▷ |
 
 # Rechtliche Hinweise
