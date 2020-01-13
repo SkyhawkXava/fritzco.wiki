@@ -140,7 +140,7 @@ und diese ggf. nachinstallieren und ggf. aktivieren.
 1.  Die Konfiguratonsdatei `SEPXXXXXXXXXXX.cnf` des Telefons auf dem TFTP-Server wie weiter unten beschrieben anpassen.
 
 ## 2.4 Anpassung der Konfigurationsdatei `SEPXXXXXXXXXXX.cnf`
-Folgendes in die Konfigurationsdatei `SEPXXXXXXXXXXX.cnf` des Telefons auf dem TFTP-Server hinzufügen:
+Folgendes in die Konfigurationsdatei `SEPXXXXXXXXXXX.cnf.xml` des Telefons auf dem TFTP-Server hinzufügen:
 
     <phoneServices>
         <provisioning>2</provisioning>
