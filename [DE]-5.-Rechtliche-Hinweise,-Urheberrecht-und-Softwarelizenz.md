@@ -6,9 +6,9 @@ Soweit nicht anders angegeben, sind alle Markenzeichen auf dieser Website marken
 * Microsoft, Windows, Internet Information Services (IIS) und ihre Logos sind eingetragene Marken oder Marken der Microsoft Corporation in den Vereinigten Staaten und/oder anderen Ländern.
 
 # Urheberrecht
-(c) 2013-2015 Till Steinbach (Autor, Urheber Erstfassung und Bearbeitung).  
-(c) 2013-2015 Christian Bartsch (Co-Autor, Bearbeitung).  
-(c) 2020 SkyhawkXava (Co-Autor, Bearbeitung).
+© 2013-2015 Till Steinbach (Autor, Urheber Erstfassung und Bearbeitung).  
+© 2013-2015 Christian Bartsch (Co-Autor, Bearbeitung).  
+© 2020 SkyhawkXava (Co-Autor, Bearbeitung).
 
 # Softwarelizenz
 Diese Software ist unter der GNU General Public License (GPL) Version 2 lizensiert. Sie kann unter folgendem Link abgerufen und eingesehen werden:
