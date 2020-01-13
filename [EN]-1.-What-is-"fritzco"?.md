@@ -1,8 +1,10 @@
+
+# 1. What is "fritzco"?
 **fritzco** is a modularized PHP scripts collection, which provides the phone books of a FRITZ!Box on Cisco IP Phones as a core task.
 
 [Cisco IP-Phone] ↔ [fritzco] ↔ [Phone book ← FRITZ!Box]
 
-# Developers
+## Developers
 * **Till Steinbach** – project initiator, maintainer from November 2013 to Dezember 2019, status: not active / stopped development.
 * **Christian Bartsch** – co-author; status: unknown.
 * **SkyhawkXava** – maintainer since January 2020, continuation of development; status: activ.
