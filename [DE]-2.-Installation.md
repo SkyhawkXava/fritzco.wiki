@@ -12,40 +12,41 @@
 
 
 # 2.1 Vorbemerkung/Voraussetzungen
-Als Basis dient ein Webserver. Dieser kann entwieder auf einem separaten Server laufen oder mittels freetz auf der FRITZ!Box selber.
+Als Basis dient ein Webserver. Dieser kann entweder auf einem separaten Server laufen oder mittels freetz auf der FRITZ!Box selbst.
 Es wird somit vorausgesetzt, dass bereits ein Webserver mit PHP zur Verfügung steht.
 
-## 2.2 Systemvoraussetzungen:
-* Standalone Webserver ("Apache 2", "Microsoft IIS") oder "freetz" auf der FRITZ!Box.
-* PHP Version 5.3 oder höher mit den Erweiterungen/Modulen `libcurl` und `mbstring`.
+# 2.2 Systemvoraussetzungen:
+* Standalone Webserver ("Apache 2", "Microsoft IIS") oder "freetz" auf der FRITZ!Box
+* PHP Version 5.3 oder höher mit den Erweiterungen/Modulen `libcurl` und `mbstring`
 
 ## 2.2.1 Webserver
-Die Praxis hat gezeigt, dass sowohl der "Apache 2" als auch der "Microsoft IIS" geeignet sind.
+Die Praxis hat gezeigt, dass sowohl "Apache 2" als auch "Microsoft IIS" als Webserver geeignet sind.
 
 ## 2.2.2 PHP
-**fritzco** wird in der Skriptsprache PHP entwickelt. Daher muss PHP über den Webserver zur Verfügung stehen.
+**fritzco** wird in der Skriptsprache PHP entwickelt. Daher muss PHP auf dem Webserver zur Verfügung stehen.
 ### Benötigte Erweiterungen/Module:
 **fritzco** benötigt folgende Erweiterungen/Module:
 * [`php-curl/libcurl`](https://www.php.net/manual/de/book.curl.php) (cURL, URL Request Library/URL transfer library/Client for URLs)
 * [`mbstring`](https://www.php.net/manual/de/book.mbstring.php) (Multibyte String)
 
 # 2.3 Installation
-1. Download aus dem Repositority.
-1. Im der Konfigurationsdateien vom "Apache 2" prüfen, wo sich der Dokumenten-Root des Webservers befinden.
-1. Im Dokuemten-Root des Webservers einen Unterordner erstellen.
-**fritzco** kopieren.
+1. Download aus dem Repository.
+1. In den Konfigurationsdateien des "Apache 2" Webservers prüfen, wo sich der Dokumenten-Root des Webservers befindet.
+1. Im Dokuemten-Root des Webservers einen Unterordner für fritzco erstellen und die heruntergeladenen Dateien in diesen Unterordner kopieren.
 1. Prüfen, welcher Benutzer den Webserver-Prozess (Daemon/Dienst) ausführt.
-1. Diesem Benutzer auf alle Unterordner und Dateien Leserechte und für die Unterordner `./books/` und `./log/` Schreibrechte zuweisen.
-1. Die Konfigurationen in den Konfigurationsdateien im Unterordner `./config/` vornehmen.
-1. Die Konfiguratonsdatei `SEPXXXXXXXXXXX.cnf` des Telefons auf dem TFTP-Server wie weiter unten beschrieben anpassen.
-1. Prüfen ob die PHP-Erweiterungen/-Module `libcurl` und `mbstring` bereits installiert sind und diese ggf. nachinstallieren und ggf. aktivieren.
+1. Diesem Benutzer auf alle Unterordner und Dateien Leserechte und für die Unterordner `./books/` und `./log/` Schreibrechte erteilen.
+1. Die nötigen Konfigurationen in den `*.config.inc.php` Dateien im Unterordner `./config/` vornehmen.
+1. Die Konfiguratonsdatei `SEPXXXXXXXXXXX.cnf(.xml)` des Telefons auf dem TFTP-Server, wie weiter unten beschrieben, anpassen.
+1. Prüfen ob die PHP-Erweiterungen/-Module `libcurl` und `mbstring` bereits installiert sind und diese ggf. nachinstallieren und aktivieren.
 
 ## 2.3.1 Erfoderliche optionale PHP-Erweiterungen nachinstallieren
 
 ### 2.3.1.1 Linux & Co.
-Bei vielen Distributionen wie "Debian" (oder darauf aufbauend) genügen folgende Kommandos auf einer Konsole (shell):
-    sudo apt-get update
-    sudo apt-get -y install php-curl php-mbstring
+Bei vielen Distributionen wie "Debian" (oder darauf aufbauend) genügen folgende Kommandos in einer Konsole (shell):
+
+`sudo apt-get update`
+
+`sudo apt-get -y install php-curl php-mbstring`
 
 ### 2.3.1.2 Microsoft Windows und IIS
 Zur Verwendung auf einem Windows Server mit IIS (Internetinformationsdienste) muss PHP als Handler hinzugefügt und die nötigen Module aktiviert werden.
@@ -75,9 +76,9 @@ phpinfo();
 10. Setzen der Berechtigung "Schreiben" für die Unterordner `\books` und `\log` für den Benutzer `IIS_IUSRS`
 
 
-## 2.4 Anpassung der Konfigurationsdatei `SEPXXXXXXXXXXX.cnf`
-Folgendes in die Konfigurationsdatei `SEPXXXXXXXXXXX.cnf` des Telefons auf dem TFTP-Server hinzufügen:
-
+## 2.4 Anpassung der Konfigurationsdatei `SEPXXXXXXXXXXX.cnf(.xml)`
+Folgendes in die Konfigurationsdatei `SEPXXXXXXXXXXX.cnf(.xml)` des Telefons auf dem TFTP-Server hinzufügen:
+```
     <phoneServices>
         <provisioning>2</provisioning>
         <phoneService  type="1" category="0">
@@ -87,3 +88,4 @@ Folgendes in die Konfigurationsdatei `SEPXXXXXXXXXXX.cnf` des Telefons auf dem T
             <version></version>
         </phoneService>
     </phoneServices>
+```
