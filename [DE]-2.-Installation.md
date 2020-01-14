@@ -15,7 +15,7 @@ Es wird somit vorausgesetzt, dass bereits ein Webserver mit PHP zur Verfügung s
 
 ## 2.2 Systemvoraussetzungen:
 *   Standalone Webserver ("Apache 2", "Microsoft IIS") oder "freetz" auf der FRITZ!Box.
-*   PHP Version 5.3 oder höher mit den Erweiterungen/Modulen `libcurl` und `mbstring`.
+*   "PHP" Version 5.3 oder höher mit den Erweiterungen/Modulen `libcurl`, `libxml` und `mbstring`.
 
 ## 2.2.1 Webserver
 Die Praxis hat gezeigt, dass sowohl "Apache 2" als auch "Microsoft IIS" als Webserver geeignet sind.
@@ -25,6 +25,7 @@ Die Praxis hat gezeigt, dass sowohl "Apache 2" als auch "Microsoft IIS" als Webs
 ### Benötigte Erweiterungen/Module:
 **fritzco** benötigt folgende Erweiterungen/Module:
 * [`php-curl/libcurl`](https://www.php.net/manual/de/book.curl.php) (cURL, URL Request Library/URL transfer library/Client for URLs)
+* [`libxml`](https://www.php.net/manual/de/book.libxml.php) (XML-Manipulation)
 * [`mbstring`](https://www.php.net/manual/de/book.mbstring.php) (Multibyte String)
 
 # 2.3 Installation
@@ -63,19 +64,19 @@ Die Praxis hat gezeigt, dass sowohl "Apache 2" als auch "Microsoft IIS" als Webs
 1.  Wenn "PHP" noch nicht installiert ist, dann mit folgenden Befehlen in der Konsole installieren:
 
     `sudo apt-get update`  
-    `sudo apt-get -y install php-common php-curl php-mbstring php-xml`
+    `sudo apt-get -y install php-common php-curl php-xml php-mbstring`
 
 1.  Prüfen, ob die "PHP"-Erweiterungen/-Module `mbstring` und `libcurl` bereits installiert sind. Zum Beispiel mit einem der nachfolgenden Konsolenbefehle:  
 
-    `dpkg --get-selections | egrep '(mbstring|libcurl)'`  
+    `dpkg --get-selections | egrep '(php-mbstring|php-curl|php-xml)'`  
 
     oder  
 
-    `dpkg -l php-mbstring` und `dpkg -l php-libcurl`  
+    `dpkg -l php-curl` und `dpkg -l php-mbstring` und `dpkg -l php-xml`  
 
     oder  
 
-    `aptitude show php-mbstring` und `aptitude show php-common`aptitude show php-libcurl`
+    `aptitude show php-curl` und `aptitude show php-mbstring` und `aptitude show php-xml`
 
 1.  Wenn die "PHP"-Erweiterungen/-Module `libcurl` oder `mbstring` noch nicht installiert sind, diese nachinstallieren und aktivieren.
 
@@ -93,10 +94,15 @@ Die Praxis hat gezeigt, dass sowohl "Apache 2" als auch "Microsoft IIS" als Webs
 
     in der Konsole ausführen.
 
+    Wenn das Paket `php-mbstring` nicht installiert sein sollte, dann anschließend  
+
+    `sudo apt-get -y install php-xml`  
+
+    in der Konsole ausführen.
 1.  Aktuelles Release von **fritzco** unter 
     *    Download: [`https://github.com/SkyhawkXava/fritzco/releases/`](https://github.com/SkyhawkXava/fritzco/releases/)
     
-    herunterladen und (beispielsweise im Homeverzeichnis `~`) speichern.
+    herunterladen und (beispielsweise im "Home"-Verzeichnis `~`) speichern.
 
 1.  In der Konfigurationsdatei des "Apache 2"-Webservers prüfen wo sich das Root-Verzeichnis des Webservers befindet. In der Regel ist die entsprechende Konfigurationsdatei unter `/etc/apache2/sites-available/000-default.conf` zu finden. Oder folgenden Befehl in der Konsole ausführen:  
 
