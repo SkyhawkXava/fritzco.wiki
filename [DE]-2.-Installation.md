@@ -147,23 +147,49 @@ Die Praxis hat gezeigt, dass sowohl der "Apache 2" als auch der "Microsoft IIS" 
     *    Ausführbare Datei: `%programfiles%\PHP\php-cgi.exe`
     *    Name: `PHPFastCGI`
 
-1.  Öffnen des Ordners `%programfiles%\PHP` und Bearbeiten der Datei `php.ini-production` in einem Editor (z. B: mit "Notepad++").
+1.  Den Ordner `%programfiles%\PHP` im "Explorer" mit folgenden Schritten öffnen:
+    1.  Die Tasten `[Windows-Taste]`+`[E]` gleichzeitig drücken.
+    1.  Die Tasten `[ALT]`+`[E]` gleichzeitig drücken.
+    1.  In dem nun fokusierten Eingabefeld (Adressfeld) den Pfad `%programfiles%\PHP` eingeben und mit der `[ENTER]`-Taste bestätigen.
 
-1.  Hinzufügen bzw. entkommentieren der folgenden Parameter und speichern als `php.ini` unter `C:\Program Files\PHP`:
+1.  Die Datei `php.ini-production` in einem Editor (z. B: mit "Notepad++") öffnen.
+
+1.  Die Datei mit `Datei`▷`Speichern unter..." in den Ordner `%programfiles%\PHP` unter dem Dateinamen `php.ini` speichern. (Den Editor jetzt noch nicht schließen.)
+
+1.  In der Datei `%programfiles%\PHP\php.ini` die nachfolgenden Parameter entkommentieren bzw. hinzufügen:
     *   Zeile 589: `error_log = syslog` (Kann im Produktivbetrieb wieder entfernt werden.)
     *   Zeile 915: `extension = "%programfiles%\PHP\ext\php_curl.dll"`
     *   Zeile 924: `extension = "%programfiles%\PHP\ext\php_mbstring.dll"`
 
-1.  Erstellen einer Testdatei Root Verzeichnis des IIS-Webservers unter `C:\inetpub\wwwroot` als `test.php` mit dem Inhalt:
+1.  Datei speichern (üblicher weise mit `[STRG]`+`[S]` und den Editor schließen.
+
+1.  Mit dem "Explorer" das "Root"-Verzeichnis `C:\inetpub\wwwroot` des Webservers öffnen.
+    1.  Die Tasten `[Windows-Taste]`+`[E]` gleichzeitig drücken.
+    1.  Die Tasten `[ALT]`+`[E]` gleichzeitig drücken.
+    1.  In dem nun fokusierten Eingabefeld (Adressfeld) den Pfad `C:\inetpub\wwwroot` eingeben und mit der `[ENTER]`-Taste bestätigen.
+
+1.  Im nun geöffneten "Root"-Verzeichnis des IIS-Webservers eine neue Datei mit dem Dateinamen `test.php` erstellen.
+
+1.  Die Datei mit einem Editor (z. B. "notepad++") öffnen und folgenden Inhalt einfügen:
 
         <?php
             phpinfo();
         ?>
 
-1.  Aufrufen der zuvor erstellen Datei `test.php` mit einem beliebigen Webbrowser mittels `http://localhost/test.php` und prüfen ob die nötigen Module `libcurl` und `mbstring` aktiviert sind.
+1.  Datei speichern (üblicherweise mit `[STRG]`+`[S]`) und den Editor beenden.
+
+1.  Einen beliebigen Webbrowser (z. B. "Mozilla Firefox") öffnen und die URL  
+
+    *   `http://localhost/test.php`
+
+    öffnen.
+
+1.   Nun auf der angezeigten Webseite prüfen, ob die nötigen Module `libcurl` und `mbstring` aktiviert sind.
 
 1.  Aktuelles Release von **fritzco** von  
-    [https://github.com/SkyhawkXava/fritzco/releases/](https://github.com/SkyhawkXava/fritzco/releases/)  
+
+    *   [https://github.com/SkyhawkXava/fritzco/releases/](https://github.com/SkyhawkXava/fritzco/releases/)  
+
     herunterladen und (beispielsweise im Homeverzeichnis `~`) speichern.
 
 1.  Entpacken der **fritzco**-Zip-Datei in das Webserver-Root-Verzeichnis unter `C:\inetpub\wwwroot`.
