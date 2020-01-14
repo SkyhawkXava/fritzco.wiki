@@ -14,23 +14,33 @@
 
 
 # 3. Konfiguration
-Die Konfiguration erfolgt über Dateien. Diese liegen im Unterordner `./config/`. Dabei gibt es eine generelle, modulübergreifende Konfigurationsdatei sowie für jedes Modul eine seperate mit den modulspezifischen Einstellungen.
+Die Konfiguration erfolgt über `inc.php` Dateien im Unterordner `config` des **fritzco** Verzeichnisses. Dabei gibt es eine generelle modulübergreifende Konfigurationsdatei sowie für jedes Modul eine Separate mit den modulspezifischen Einstellungen.
+
+Der Inhalt der Konfigurationsdateien wird in PHP notiert. Die Optionen werden per Variablen und Konstanten definiert.
+
 ## 3.1 `general.config.inc.php`
 In dieser Datei werden die modulübergreifenden Einstellungen festgelegt.
 
-Der Inhalt der Konfigurationsdateien wird in PHP notiert. Die Optionen werden per Variablen uns Konstanten definiert.
+```php
+$language = "de";			// Definiert die Sprache, verfügbar sind "de" und "en"
+$logging_activated = false;		// Steuert den Debug Modus zum loggen
+$logging_format = "txt";		// Definiert das Format der Log Datei
+$logging_path = __DIR__ . '/../log/';	// Definiert das Verzeichnis zur Ausgabe der Logdatei
+```
 
 ## 3.2 `authenticate.config.inc.php`
 In dieser Datei werden die Einstellungen für das Authentifikationsmodul festgelegt. Es enthält die Zugangsdaten der einzelnen Telefone.
 ### 3.2.1 `$authdata`
-Zugangsdaten für die einzelnen Telefone. Sie werden über Arrays definiert. Der Variablen $`authdata` wird ein zugewiesen, welches wiederum ein oder mehrere Unterarrays enthält; eins pro Telefonzugangsdaten. In den Unterarrays werden jeweils die drei Schlüssel
-* `devicename`, welcher den Gerätenamen beginnend mit 'SEP' enthält,
-* `UserID`, welcher die Benutzer-ID (bzw. Benutzernamen) enthält, und
-* `Password`, welches das Password enthält,
-zugewiesen.
+Enthält Zugangsdaten für die einzelnen Telefone. Diese werden über Arrays definiert. Der Variable `$authdata` wird ein Array zugewiesen, welches wiederum ein oder mehrere Unterarrays enthält; eins pro Telefonzugangsdaten.
+
+In jedem Unterarray werden jeweils folgende drei Schlüssel zugewiesen:
+
+* `devicename` - Enthält den Gerätenamen, normalerweise `SEP<MAC-Adresse>`
+* `UserID` - Enthält die Benutzer-ID (bzw. Benutzernamen)
+* `Password` - Enthält das Passwort
 
 **Beispiel:**
-
+```php
     $authdata = array( array( 'devicename' => 'SEPXXXXXXXXXXXX',
                                   'UserID" => "cisco1', 
                                 'Password' => 'phone1',
@@ -40,7 +50,7 @@ zugewiesen.
                                 'Password' => 'phone2',
                        )
                 );
-
+```
 ## 3.3 `directory.config.inc.php`
 In dieser Datei werden die Einstellungen für das Telefonbuchmodul festgelegt.
 
