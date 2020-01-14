@@ -163,12 +163,12 @@ Die Praxis hat gezeigt, dass sowohl der "Apache 2" als auch der "Microsoft IIS" 
 
 1.  Datei speichern (üblicherweise mit `[STRG]`+`[S]` und den Editor schließen.
 
-1.  Mit dem "Explorer" das "Root"-Verzeichnis `C:\inetpub\wwwroot` des Webservers öffnen.
+1.  Mit dem "Explorer" das "Root"-Verzeichnis `C:\inetpub\wwwroot` des "IIS"-Webservers öffnen.
     1.  Die Tasten `[Windows-Taste]`+`[E]` gleichzeitig drücken.
     1.  Die Tasten `[ALT]`+`[E]` gleichzeitig drücken.
     1.  In dem nun fokusierten Eingabefeld (Adressfeld) den Pfad `C:\inetpub\wwwroot` eingeben und mit der `[ENTER]`-Taste bestätigen.
 
-1.  Im nun geöffneten "Root"-Verzeichnis des IIS-Webservers eine neue Datei mit dem Dateinamen `test.php` erstellen.
+1.  Im nun geöffneten "Root"-Verzeichnis des "IIS"-Webservers eine neue Datei mit dem Dateinamen `test.php` erstellen.
 
 1.  Die Datei mit einem Editor (z. B. "notepad++") öffnen und folgenden Inhalt einfügen:
 
