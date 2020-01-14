@@ -30,63 +30,98 @@ Die Praxis hat gezeigt, dass sowohl der "Apache 2" als auch der "Microsoft IIS" 
 # 2.3 Installation
 
 ## 2.3.1 Linux & Co.
-*Hinweis:* Nachfolgendes Vorgehen bzw. die nachfolgenden Konsolenbefehle gehen davon aus, dass eine "Debian"-Distribution oder darauf aufbauende Distribution installiert ist. Benutzernamen und Gruppen sowie Pfade und ggf. die Paketnamen sind an die eigene "Linux"-Installation bzw. der jeweils installierten Distribution anzupassen.
+*Hinweis:* Nachfolgendes Vorgehen bzw. die nachfolgenden Konsolenbefehle gehen davon aus, dass eine "Debian"-Distribution oder darauf eine aufbauende Distribution installiert ist. Benutzernamen und Gruppen sowie Pfade und ggf. die Paketnamen sind an die eigene "Linux"-Installation bzw. der jeweils installierten Distribution anzupassen.
 
-1.  Prüfen, ob der "Apache "-Webserver installiert ist. Zum Beispiel mit den nachfolgenden Konsolenbefehlen:
+1.  Prüfen, ob der "Apache 2"-Webserver installiert ist. Zum Beispiel mit den nachfolgenden Konsolenbefehlen:
+
     `dpkg --get-selections | grep apache`  
+
     oder  
+
     `dpkg -l apache2`  
+
     oder  
+
     `aptitude show apache2`
 
 1.  Wenn der "Apache 2"-Webserver nicht installiert ist, folgenden Befehl auf der Konsole ausführen:  
+
     `sudo apt-get -y install apache2` 
 
 1.  Prüfen, ob "PHP" installiert ist. Zum Beispiel mit den nachfolgenden Konsolenbefehlen:  
+
     `dpkg --get-selections | grep php`  
+
     oder  
+
     `dpkg -l php-common`  
+
     oder  
+
     `aptitude show php-common`
 
 1.  Wenn "PHP" noch nicht installiert ist, dann mit folgenden Befehlen auf der Konsole "PHP" installieren:
 
-        sudo apt-get update
-        sudo apt-get -Y install php-common php-curl php-mbstring php-xml
+    `sudo apt-get update`
+    `sudo apt-get -y install php-common php-curl php-mbstring php-xml`
 
 1.  Prüfen ob die "PHP"-Erweiterungen/-Module `mbstring` und `libcurl` bereits installiert sind. Zum Beispiel mit den nachfolgenden Konsolenbefehlen:  
+
     `dpkg --get-selections | egrep '(mbstring|libcurl)'`  
+
     oder  
+
     `dpkg -l php-mbstring` und `dpkg -l php-libcurl`  
+
     oder  
+
     `aptitude show php-mbstring` und `aptitude show php-common`aptitude show php-libcurl`
 
-1.  Wenn die "PHP"-Erweiterungen/-Module `libcurl` oder `mbstring` noch nicht installiert sind, diese nachinstallieren.
-und diese ggf. nachinstallieren und ggf. aktivieren.
+1.  Wenn die "PHP"-Erweiterungen/-Module `libcurl` oder `mbstring` noch nicht installiert sind, diese nachinstallieren und diese ggf. nachinstallieren und ggf. aktivieren.
 
     Zunächst `sudo apt-get update` auf der Konsole ausführen.  
 
-    Wenn das Paket `php-curl` nicht installiert sein sollte, dann anschließend `sudo apt-get -y install php-curl` auf der Konsole ausführen.  
+    Wenn das Paket `php-curl` nicht installiert sein sollte, dann anschließend  
 
-    Wenn das Paket `php-mbstring` nicht installiert sein sollte, dann anschließend `sudo apt-get -y install php-mbstring`auf der Konsole ausführen.
+    `sudo apt-get -y install php-curl`  
 
-1.  Aktuelles Release von **fritzco** von  
-    [https://github.com/SkyhawkXava/fritzco/releases/](https://github.com/SkyhawkXava/fritzco/releases/)
+    auf der Konsole ausführen.
+
+    Wenn das Paket `php-mbstring` nicht installiert sein sollte, dann anschließend  
+
+    `sudo apt-get -y install php-mbstring`  
+
+    auf der Konsole ausführen.
+
+1.  Aktuelles Release von **fritzco** von 
+    *    [https://github.com/SkyhawkXava/fritzco/releases/](https://github.com/SkyhawkXava/fritzco/releases/)
+    
     herunterladen und (beispielsweise im Homeverzeichnis `~`) speichern.
 
 1.  In der Konfigurationsdatei vom "Apache 2" prüfen, wo sich der Dokumenten-Root des Webservers befinden. In der Regel ist die entsprechende Konfigurationsdatei unter `/etc/apache2/sites-available/000-default.conf` zu finden. Oder folgenden Befehl auf der Konsole ausführen:  
+
     `cat /etc/apache2/sites-available/000-default.conf | grep DocumentRoot`
 
-1.  Den Inhalt des heruntergeladenen Zip-Archivs im Dokumenten-Root des Webservers -- entweder im Stammverzeichnis oder in einem Unterordner -- entpacken. Hierzu mit dem Konsolenbefehl `cd /[Verzeichnispfad]` wechseln und dort den Konsolenbefehl `unzip ./fritzco1-2.zip -d /[Pfad zum Apache 2-Dokumentenroot]` ausführen.
+1.  Den Inhalt des heruntergeladenen Zip-Archivs im Dokumenten-Root des Webservers – entweder im Stammverzeichnis oder in einem Unterordner – entpacken. Hierzu mit dem Konsolenbefehl
 
-1.  Prüfen, welcher Benutzer den Webserver-Prozess (Daemon/Dienst) ausführt. Bei "Debian" sollten der Benutzer und die Gruppe des "Apache 2"-Prozesses (daemon-Prozess) `www-data` lauten. Dies kann in der Konfigurationsdatei des "Apache 2" (`/etc/apache2/apache2.conf`) mit nachfolgendem Konsolenbefehl geprüft werden: `cat /etc/apache2/envvars | egrep '(APACHE_RUN_USER|APACHE_RUN_GROUP)'`
+    `cd /[Verzeichnispfad]`
 
-1.  Diesem Benutzer auf alle Unterordner und Dateien Leserechte und für die Unterordner `./books/` und `./log/` zusätzlich Schreibrechte mit nachfolgenden Konsolenbefehlen zuweisen.  
+    wechseln und dort den Konsolenbefehl
 
-        sudo chown -R www-data:wwwdata /var/www/html/fritzco
-        sudo chmod -R 544 /var/www/html/fritzco
-        sudo chmod -R 744 /var/www/html/fritzco/books
-        sudo chmod -R 744 /var/www/html/fritzco/log
+    `unzip ./fritzco1-2.zip -d /[Pfad zum Apache 2-Dokumentenroot]`
+
+    ausführen.
+
+1.  Prüfen, welcher Benutzer den Webserver-Prozess (Daemon/Dienst) ausführt. Bei "Debian" sollten der Benutzer und die Gruppe des "Apache 2"-Prozesses (daemon-Prozess) `www-data` lauten. Dies kann in der Konfigurationsdatei des "Apache 2" (`/etc/apache2/apache2.conf`) mit nachfolgendem Konsolenbefehl geprüft werden:
+
+    `cat /etc/apache2/envvars | egrep '(APACHE_RUN_USER|APACHE_RUN_GROUP)'`
+
+1.  Diesem Benutzer auf alle Unterordner und Dateien Leserechte und für die Unterordner `./books/` und `./log/` zusätzlich Schreibrechte mit nachfolgenden Konsolenbefehlen zuweisen.
+
+     `sudo chown -R www-data:wwwdata /var/www/html/fritzco`
+     `sudo chmod -R 544 /var/www/html/fritzco`
+     `sudo chmod -R 744 /var/www/html/fritzco/books`
+     `sudo chmod -R 744 /var/www/html/fritzco/log`
 
 1.  Konfiguration in den Konfigurationsdateien im Unterordner `./config/` vornehmen.
 
@@ -107,10 +142,10 @@ und diese ggf. nachinstallieren und ggf. aktivieren.
 1.  Öffnen der "Handlerzuordnungen" und Auswahl "Modulzuordnung hinzufügen...".
 
 1.  Konfiguration für "PHP":
-    -    Anforderungspfad: `*.php`
-    -    Modul: `FastCgiModule`
-    -    Ausführbare Datei: `%programfiles%\PHP\php-cgi.exe`
-    -    Name: `PHPFastCGI`
+    *    Anforderungspfad: `*.php`
+    *    Modul: `FastCgiModule`
+    *    Ausführbare Datei: `%programfiles%\PHP\php-cgi.exe`
+    *    Name: `PHPFastCGI`
 
 1.  Öffnen des Ordners `%programfiles%\PHP` und Bearbeiten der Datei `php.ini-production` in einem Editor (z. B: mit "Notepad++").
 
