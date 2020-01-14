@@ -157,9 +157,12 @@ Die Praxis hat gezeigt, dass sowohl der "Apache 2" als auch der "Microsoft IIS" 
 1.  Die Datei mit `Datei`▷`Speichern unter...` in den Ordner `%programfiles%\PHP` unter dem Dateinamen `php.ini` speichern. (Den Editor jetzt noch nicht schließen.)
 
 1.  In der noch im Editor geöffneten Datei `%programfiles%\PHP\php.ini` die nachfolgenden Parameter entkommentieren bzw. hinzufügen:
-    *   Zeile 589: `error_log = syslog` (Kann im Produktivbetrieb wieder entfernt werden.)
-    *   Zeile 915: `extension = "%programfiles%\PHP\ext\php_curl.dll"`
-    *   Zeile 924: `extension = "%programfiles%\PHP\ext\php_mbstring.dll"`
+        *   Zeile 589: `error_log = syslog` (Kann im Produktivbetrieb wieder entfernt werden.)
+        *   Zeile 915: `extension = "%programfiles%\PHP\ext\php_curl.dll"`
+        *   Zeile 924: `extension = "%programfiles%\PHP\ext\php_mbstring.dll"`
+    (*Hinweis:* Die Zeilennummern können abweichen.)
+
+
 
 1.  Datei speichern (üblicherweise mit `[STRG]`+`[S]` und den Editor schließen.
 
@@ -186,13 +189,21 @@ Die Praxis hat gezeigt, dass sowohl der "Apache 2" als auch der "Microsoft IIS" 
 
 1.   Nun auf der angezeigten Webseite prüfen, ob die nötigen Module `libcurl` und `mbstring` aktiviert sind.
 
+1.   Wenn die Prüfung negativ ausfällt, nochmals die die Konfigurationsdatei `%programfiles%\PHP\php.ini` in einem Editor öfnnen und mit Schritt Nr. 10 fortsetzen.
+
 1.  Aktuelles Release von **fritzco** von  
 
     *   [https://github.com/SkyhawkXava/fritzco/releases/](https://github.com/SkyhawkXava/fritzco/releases/)  
 
-    herunterladen und (beispielsweise im Homeverzeichnis `~`) speichern.
+    herunterladen.
 
-1.  Entpacken der **fritzco**-Zip-Datei in das Webserver-Root-Verzeichnis unter `C:\inetpub\wwwroot`.
+1.  Den Speicherort der heruntergeladnen ZIP-Datei (üblicherweise `%USERPROFILE%\Downloads`) im "Explorer" öffnen.
+        1.  Die Tasten `[Windows-Taste]`+`[E]` gleichzeitig drücken.
+        1.  Die Tasten `[ALT]`+`[E]` gleichzeitig drücken.
+        1.  In dem nun fokusierten Eingabefeld (Adressfeld) den Pfad `%USERPROFILE%\Downloads` eingeben und mit der `[ENTER]`-Taste bestätigen.
+
+
+1.  Die **fritzco**-ZIP-Datei in das "Root"-Verzeichnis des "IIS"-Webservers unter `C:\inetpub\wwwroot` entpacken.
 
 1.  Setzen der Berechtigung "Schreiben" für die Unterordner `\books` und `\log` für den Benutzer `IIS_IUSRS`.
 
