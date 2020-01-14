@@ -5,7 +5,7 @@
 | [▷](https://github.com/SkyhawkXava/fritzco/wiki/%5BDE%5D-2.-Installation) |
 
 # 1. Was ist "fritzco"?
-**fritzco** ist eine modularisierte PHP-Skriptsammlung, welche als Kernaufgabe die Telefonbücher einer FRITZ!Box auf Cisco IP Telefone bereitstellt.
+**fritzco** ist eine modularisierte PHP-Skriptsammlung, welche als Kernaufgabe die Telefonbücher einer FRITZ!Box auf Cisco IP Telefonen bereitstellt.
 
 [Cisco IP-Telefon] ↔ [fritzco] ↔ [Telefonbuch ← FRITZ!Box]
 
