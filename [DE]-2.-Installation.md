@@ -156,7 +156,7 @@ Die Praxis hat gezeigt, dass sowohl der "Apache 2" als auch der "Microsoft IIS" 
 
 1.  Die Datei mit `Datei`▷`Speichern unter...` in den Ordner `%programfiles%\PHP` unter dem Dateinamen `php.ini` speichern. (Den Editor jetzt noch nicht schließen.)
 
-1.  In der Datei `%programfiles%\PHP\php.ini` die nachfolgenden Parameter entkommentieren bzw. hinzufügen:
+1.  In der noch im Editor geöffneten Datei `%programfiles%\PHP\php.ini` die nachfolgenden Parameter entkommentieren bzw. hinzufügen:
     *   Zeile 589: `error_log = syslog` (Kann im Produktivbetrieb wieder entfernt werden.)
     *   Zeile 915: `extension = "%programfiles%\PHP\ext\php_curl.dll"`
     *   Zeile 924: `extension = "%programfiles%\PHP\ext\php_mbstring.dll"`
