@@ -94,7 +94,7 @@ Die Praxis hat gezeigt, dass sowohl der "Apache 2" als auch der "Microsoft IIS" 
     auf der Konsole ausführen.
 
 1.  Aktuelles Release von **fritzco** von 
-    *    [https://github.com/SkyhawkXava/fritzco/releases/](https://github.com/SkyhawkXava/fritzco/releases/)
+    *    Download: [`https://github.com/SkyhawkXava/fritzco/releases/`](https://github.com/SkyhawkXava/fritzco/releases/)
     
     herunterladen und (beispielsweise im Homeverzeichnis `~`) speichern.
 
@@ -131,7 +131,7 @@ Die Praxis hat gezeigt, dass sowohl der "Apache 2" als auch der "Microsoft IIS" 
 *Hinweis:* Zur Verwendung auf einem "Windows"-Server mit "IIS" ("Internet Informationsdienste") muss "PHP" als "Handler" hinzugefügt und die nötigen Module aktiviert werden.
 
 1.  Download der aktuellen "PHP"-Dateien als "NonThreadSafe":  
-    *   Download: [https://windows.php.net/download/](https://windows.php.net/download/)
+    *   Download: [`https://windows.php.net/download/`](https://windows.php.net/download/)
 
 1.  Erstellen eines neuen Ordners unter `%programfiles%\PHP`.
 
@@ -157,9 +157,9 @@ Die Praxis hat gezeigt, dass sowohl der "Apache 2" als auch der "Microsoft IIS" 
 1.  Die Datei mit `Datei`▷`Speichern unter...` in den Ordner `%programfiles%\PHP` unter dem Dateinamen `php.ini` speichern. (Den Editor jetzt noch nicht schließen.)
 
 1.  In der noch im Editor geöffneten Datei `%programfiles%\PHP\php.ini` die nachfolgenden Parameter entkommentieren bzw. hinzufügen:
-        *   Zeile 589: `error_log = syslog` (Kann im Produktivbetrieb wieder entfernt werden.)
-        *   Zeile 915: `extension = "%programfiles%\PHP\ext\php_curl.dll"`
-        *   Zeile 924: `extension = "%programfiles%\PHP\ext\php_mbstring.dll"`
+    *   Zeile 589: `error_log = syslog` (Kann im Produktivbetrieb wieder entfernt werden.)
+    *   Zeile 915: `extension = "%programfiles%\PHP\ext\php_curl.dll"`
+    *   Zeile 924: `extension = "%programfiles%\PHP\ext\php_mbstring.dll"`  
     (*Hinweis:* Die Zeilennummern können abweichen.)
 
 
@@ -183,7 +183,7 @@ Die Praxis hat gezeigt, dass sowohl der "Apache 2" als auch der "Microsoft IIS" 
 
 1.  Einen beliebigen Webbrowser (z. B. "Mozilla Firefox") öffnen und die URL  
 
-    *   `http://localhost/test.php`
+    *   [`http://localhost/test.php`](http://localhost/test.php)
 
     öffnen.
 
@@ -193,15 +193,14 @@ Die Praxis hat gezeigt, dass sowohl der "Apache 2" als auch der "Microsoft IIS" 
 
 1.  Aktuelles Release von **fritzco** von  
 
-    *   [https://github.com/SkyhawkXava/fritzco/releases/](https://github.com/SkyhawkXava/fritzco/releases/)  
+    *   Download: [`https://github.com/SkyhawkXava/fritzco/releases/`](https://github.com/SkyhawkXava/fritzco/releases/)
 
     herunterladen.
 
 1.  Den Speicherort der heruntergeladnen ZIP-Datei (üblicherweise `%USERPROFILE%\Downloads`) im "Explorer" öffnen.
-        1.  Die Tasten `[Windows-Taste]`+`[E]` gleichzeitig drücken.
-        1.  Die Tasten `[ALT]`+`[E]` gleichzeitig drücken.
-        1.  In dem nun fokusierten Eingabefeld (Adressfeld) den Pfad `%USERPROFILE%\Downloads` eingeben und mit der `[ENTER]`-Taste bestätigen.
-
+    1.  Die Tasten `[Windows-Taste]`+`[E]` gleichzeitig drücken.
+    1.  Die Tasten `[ALT]`+`[E]` gleichzeitig drücken.
+    1.  In dem nun fokusierten Eingabefeld (Adressfeld) den Pfad `%USERPROFILE%\Downloads` eingeben und mit der `[ENTER]`-Taste bestätigen.
 
 1.  Die **fritzco**-ZIP-Datei in das "Root"-Verzeichnis des "IIS"-Webservers unter `C:\inetpub\wwwroot` entpacken.
 
