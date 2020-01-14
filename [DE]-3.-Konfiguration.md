@@ -4,7 +4,7 @@
 | [◁](https://github.com/SkyhawkXava/fritzco/wiki/%5BDE%5D-2.-Installation) 
 | [▷](https://github.com/SkyhawkXava/fritzco/wiki/%5BDE%5D-4.-Unterst%C3%BCtzung) |
 
-3. [Konfiguration](#3-konfiguration)
+3. [Konfiguration](#3-konfiguration)  
 3.1 [`general.config.inc.php`](#31-generalconfigincphp)  
 3.2 [`authenticate.config.inc.php`](#32-authenticateconfigincphp)  
 3.2.1 [`$authdata`](#321-authdata)  
