@@ -10,7 +10,7 @@
 [2.4 Anpassung der Konfigurationsdatei `SEPXXXXXXXXXXX.cnf.xml`](#24-anpassung-der-konfigurationsdatei-sepxxxxxxxxxxxcnfxml)
 
 # 2.1 Vorbemerkung/Voraussetzungen
-Als Basis dient ein Webserver. Dieser kann entwieder auf einem separaten Server laufen oder mittels freetz auf der FRITZ!Box selber.
+Als Basis dient ein Webserver. Dieser kann entweder auf einem separaten Server laufen oder mittels freetz auf der FRITZ!Box selbst.
 Es wird somit vorausgesetzt, dass bereits ein Webserver mit PHP zur Verfügung steht.
 
 ## 2.2 Systemvoraussetzungen:
@@ -18,10 +18,10 @@ Es wird somit vorausgesetzt, dass bereits ein Webserver mit PHP zur Verfügung s
 *   PHP Version 5.3 oder höher mit den Erweiterungen/Modulen `libcurl` und `mbstring`.
 
 ## 2.2.1 Webserver
-Die Praxis hat gezeigt, dass sowohl der "Apache 2" als auch der "Microsoft IIS" geeignet sind.
+Die Praxis hat gezeigt, dass sowohl "Apache 2" als auch "Microsoft IIS" als Webserver geeignet sind.
 
 ## 2.2.2 PHP
-**fritzco** wird in der Skriptsprache PHP entwickelt. Daher muss PHP über den Webserver zur Verfügung stehen.
+**fritzco** wird in der Skriptsprache PHP entwickelt, entsprechend muss PHP auf dem Webserver zur Verfügung stehen.
 ### Benötigte Erweiterungen/Module:
 **fritzco** benötigt folgende Erweiterungen/Module:
 * [`php-curl/libcurl`](https://www.php.net/manual/de/book.curl.php) (cURL, URL Request Library/URL transfer library/Client for URLs)
@@ -30,9 +30,9 @@ Die Praxis hat gezeigt, dass sowohl der "Apache 2" als auch der "Microsoft IIS" 
 # 2.3 Installation
 
 ## 2.3.1 Linux & Co.
-*Hinweis:* Nachfolgendes Vorgehen bzw. die nachfolgenden Konsolenbefehle gehen davon aus, dass eine "Debian"-Distribution oder darauf eine aufbauende Distribution installiert ist. Benutzernamen und Gruppen sowie Pfade und ggf. die Paketnamen sind an die eigene "Linux"-Installation bzw. der jeweils installierten Distribution anzupassen.
+*Hinweis:* Nachfolgendes Vorgehen bzw. die nachfolgenden Konsolenbefehle gehen davon aus, dass eine "Debian"-Distribution oder eine darauf aufbauende Distribution installiert ist. Benutzernamen und Gruppen sowie Pfade und ggf. Paketnamen sind an die eigene "Linux"-Installation bzw. die jeweils installierten Distribution anzupassen.
 
-1.  Prüfen, ob der "Apache 2"-Webserver installiert ist. Zum Beispiel mit den nachfolgenden Konsolenbefehlen:
+1.  Prüfen, ob der "Apache 2"-Webserver installiert ist. Zum Beispiel mit einem der nachfolgenden Konsolenbefehlen:
 
     `dpkg --get-selections | grep apache`  
 
@@ -44,11 +44,11 @@ Die Praxis hat gezeigt, dass sowohl der "Apache 2" als auch der "Microsoft IIS" 
 
     `aptitude show apache2`
 
-1.  Wenn der "Apache 2"-Webserver nicht installiert ist, folgenden Befehl auf der Konsole ausführen:  
+1.  Wenn der "Apache 2"-Webserver nicht installiert ist, folgenden Befehl in der Konsole ausführen:  
 
     `sudo apt-get -y install apache2` 
 
-1.  Prüfen, ob "PHP" installiert ist. Zum Beispiel mit den nachfolgenden Konsolenbefehlen:  
+1.  Prüfen, ob "PHP" installiert ist, zum Beispiel mit einem der nachfolgenden Konsolenbefehlen:  
 
     `dpkg --get-selections | grep php`  
 
@@ -60,12 +60,12 @@ Die Praxis hat gezeigt, dass sowohl der "Apache 2" als auch der "Microsoft IIS" 
 
     `aptitude show php-common`
 
-1.  Wenn "PHP" noch nicht installiert ist, dann mit folgenden Befehlen auf der Konsole "PHP" installieren:
+1.  Wenn "PHP" noch nicht installiert ist, dann mit folgenden Befehlen in der Konsole installieren:
 
     `sudo apt-get update`  
     `sudo apt-get -y install php-common php-curl php-mbstring php-xml`
 
-1.  Prüfen ob die "PHP"-Erweiterungen/-Module `mbstring` und `libcurl` bereits installiert sind. Zum Beispiel mit den nachfolgenden Konsolenbefehlen:  
+1.  Prüfen, ob die "PHP"-Erweiterungen/-Module `mbstring` und `libcurl` bereits installiert sind. Zum Beispiel mit einem der nachfolgenden Konsolenbefehle:  
 
     `dpkg --get-selections | egrep '(mbstring|libcurl)'`  
 
@@ -77,36 +77,36 @@ Die Praxis hat gezeigt, dass sowohl der "Apache 2" als auch der "Microsoft IIS" 
 
     `aptitude show php-mbstring` und `aptitude show php-common`aptitude show php-libcurl`
 
-1.  Wenn die "PHP"-Erweiterungen/-Module `libcurl` oder `mbstring` noch nicht installiert sind, diese nachinstallieren und diese ggf. nachinstallieren und ggf. aktivieren.
+1.  Wenn die "PHP"-Erweiterungen/-Module `libcurl` oder `mbstring` noch nicht installiert sind, diese nachinstallieren und aktivieren.
 
-    Zunächst `sudo apt-get update` auf der Konsole ausführen.  
+    Zunächst `sudo apt-get update` in der Konsole ausführen.  
 
     Wenn das Paket `php-curl` nicht installiert sein sollte, dann anschließend  
 
     `sudo apt-get -y install php-curl`  
 
-    auf der Konsole ausführen.
+    in der Konsole ausführen.
 
     Wenn das Paket `php-mbstring` nicht installiert sein sollte, dann anschließend  
 
     `sudo apt-get -y install php-mbstring`  
 
-    auf der Konsole ausführen.
+    in der Konsole ausführen.
 
-1.  Aktuelles Release von **fritzco** von 
+1.  Aktuelles Release von **fritzco** unter 
     *    Download: [`https://github.com/SkyhawkXava/fritzco/releases/`](https://github.com/SkyhawkXava/fritzco/releases/)
     
     herunterladen und (beispielsweise im Homeverzeichnis `~`) speichern.
 
-1.  In der Konfigurationsdatei vom "Apache 2" prüfen, wo sich der Dokumenten-Root des Webservers befinden. In der Regel ist die entsprechende Konfigurationsdatei unter `/etc/apache2/sites-available/000-default.conf` zu finden. Oder folgenden Befehl auf der Konsole ausführen:  
+1.  In der Konfigurationsdatei des "Apache 2"-Webservers prüfen wo sich das Root-Verzeichnis des Webservers befindet. In der Regel ist die entsprechende Konfigurationsdatei unter `/etc/apache2/sites-available/000-default.conf` zu finden. Oder folgenden Befehl in der Konsole ausführen:  
 
     `cat /etc/apache2/sites-available/000-default.conf | grep DocumentRoot`
 
-1.  Den Inhalt des heruntergeladenen Zip-Archivs im Dokumenten-Root des Webservers – entweder im Stammverzeichnis oder in einem Unterordner – entpacken. Hierzu mit dem Konsolenbefehl
+1.  Den Inhalt des heruntergeladenen Zip-Archivs im Root-Verzeichnis des Webservers – entweder in das Stammverzeichnis oder in einen Unterordner – entpacken. Hierzu mit dem Konsolenbefehl
 
     `cd /[Verzeichnispfad]`
 
-    wechseln und dort den Konsolenbefehl
+    in das Verzeichnis wechseln und dort den Konsolenbefehl
 
     `unzip ./fritzco1-2.zip -d /[Pfad zum Apache 2-Dokumentenroot]`
 
@@ -150,9 +150,9 @@ Die Praxis hat gezeigt, dass sowohl der "Apache 2" als auch der "Microsoft IIS" 
 1.  Den Ordner `%programfiles%\PHP` im "Explorer" mit folgenden Schritten öffnen:
     1.  Die Tasten `[Windows-Taste]`+`[E]` gleichzeitig drücken.
     1.  Die Tasten `[ALT]`+`[E]` gleichzeitig drücken.
-    1.  In dem nun fokusierten Eingabefeld (Adressfeld) den Pfad `%programfiles%\PHP` eingeben und mit der `[ENTER]`-Taste bestätigen.
+    1.  In dem nun fokussierten Eingabefeld (Adressfeld) den Pfad `%programfiles%\PHP` eingeben und mit der `[ENTER]`-Taste bestätigen.
 
-1.  Die Datei `php.ini-production` in einem Editor (z. B: mit "Notepad++") öffnen.
+1.  Die Datei `php.ini-production` in einem Editor (z. B. mit "Notepad++") öffnen.
 
 1.  Die Datei mit `Datei`▷`Speichern unter...` in den Ordner `%programfiles%\PHP` unter dem Dateinamen `php.ini` speichern. (Den Editor jetzt noch nicht schließen.)
 
@@ -160,28 +160,28 @@ Die Praxis hat gezeigt, dass sowohl der "Apache 2" als auch der "Microsoft IIS" 
     *   Zeile 589: `error_log = syslog` (Kann im Produktivbetrieb wieder entfernt werden.)
     *   Zeile 915: `extension = "%programfiles%\PHP\ext\php_curl.dll"`
     *   Zeile 924: `extension = "%programfiles%\PHP\ext\php_mbstring.dll"`  
-    (*Hinweis:* Die Zeilennummern können abweichen.)
+    (*Hinweis:* Die Zeilennummern können abweichen)
 
 
 
-1.  Datei speichern (üblicherweise mit `[STRG]`+`[S]` und den Editor schließen.
+1.  Datei speichern (üblicherweise mit `[STRG]`+`[S]`) und den Editor schließen.
 
-1.  Mit dem "Explorer" das "Root"-Verzeichnis `C:\inetpub\wwwroot` des "IIS"-Webservers öffnen.
+1.  Im "Explorer" das "Root"-Verzeichnis `C:\inetpub\wwwroot` des "IIS"-Webservers öffnen.
     1.  Die Tasten `[Windows-Taste]`+`[E]` gleichzeitig drücken.
     1.  Die Tasten `[ALT]`+`[E]` gleichzeitig drücken.
-    1.  In dem nun fokusierten Eingabefeld (Adressfeld) den Pfad `C:\inetpub\wwwroot` eingeben und mit der `[ENTER]`-Taste bestätigen.
+    1.  In dem nun fokussierten Eingabefeld (Adressfeld) den Pfad `C:\inetpub\wwwroot` eingeben und mit der `[ENTER]`-Taste bestätigen.
 
 1.  Im nun geöffneten "Root"-Verzeichnis des "IIS"-Webservers eine neue Datei mit dem Dateinamen `test.php` erstellen.
 
-1.  Die Datei mit einem Editor (z. B. "notepad++") öffnen und folgenden Inhalt einfügen:
-
+1.  Die Datei mit einem Editor (z. B. "Notepad++") öffnen und folgenden Inhalt einfügen:
+```php
         <?php
             phpinfo();
         ?>
-
+```
 1.  Datei speichern (üblicherweise mit `[STRG]`+`[S]`) und den Editor beenden.
 
-1.  Einen beliebigen Webbrowser (z. B. "Mozilla Firefox") öffnen und die URL  
+1.  Einen beliebigen Webbrowser (z. B. "Mozilla Firefox") starten und die URL  
 
     *   [`http://localhost/test.php`](http://localhost/test.php)
 
@@ -191,28 +191,28 @@ Die Praxis hat gezeigt, dass sowohl der "Apache 2" als auch der "Microsoft IIS" 
 
 1.   Wenn die Prüfung negativ ausfällt, nochmals die die Konfigurationsdatei `%programfiles%\PHP\php.ini` in einem Editor öfnnen und mit Schritt Nr. 10 fortsetzen.
 
-1.  Aktuelles Release von **fritzco** von  
+1.  Aktuelles Release von **fritzco** unter  
 
     *   Download: [`https://github.com/SkyhawkXava/fritzco/releases/`](https://github.com/SkyhawkXava/fritzco/releases/)
 
     herunterladen.
 
-1.  Den Speicherort der heruntergeladnen ZIP-Datei (üblicherweise `%USERPROFILE%\Downloads`) im "Explorer" öffnen.
+1.  Den Speicherort der heruntergeladenen ZIP-Datei (üblicherweise `%USERPROFILE%\Downloads`) im "Explorer" öffnen.
     1.  Die Tasten `[Windows-Taste]`+`[E]` gleichzeitig drücken.
     1.  Die Tasten `[ALT]`+`[E]` gleichzeitig drücken.
-    1.  In dem nun fokusierten Eingabefeld (Adressfeld) den Pfad `%USERPROFILE%\Downloads` eingeben und mit der `[ENTER]`-Taste bestätigen.
+    1.  In dem nun fokussierten Eingabefeld (Adressfeld) den Pfad `%USERPROFILE%\Downloads` eingeben und mit der `[ENTER]`-Taste bestätigen.
 
 1.  Die **fritzco**-ZIP-Datei in das "Root"-Verzeichnis des "IIS"-Webservers unter `C:\inetpub\wwwroot` entpacken.
 
 1.  Setzen der Berechtigung "Schreiben" für die Unterordner `\books` und `\log` für den Benutzer `IIS_IUSRS`.
 
-1.  Konfiguration in den Konfigurationsdateien im Unterordner `./config/` vornehmen.
+1.  Konfiguration in den Konfigurationsdateien im Unterordner `\config` vornehmen.
 
 1.  Die Konfiguratonsdatei `SEPXXXXXXXXXXX.cnf.xml` des Telefons auf dem TFTP-Server wie weiter unten beschrieben anpassen.
 
 ## 2.4 Anpassung der Konfigurationsdatei `SEPXXXXXXXXXXX.cnf.xml`
 Folgendes in die Konfigurationsdatei `SEPXXXXXXXXXXX.cnf.xml` des Telefons auf dem TFTP-Server hinzufügen:
-
+```xml
     <phoneServices>
         <provisioning>2</provisioning>
         <phoneService  type="1" category="0">
@@ -222,3 +222,4 @@ Folgendes in die Konfigurationsdatei `SEPXXXXXXXXXXX.cnf.xml` des Telefons auf d
             <version></version>
         </phoneService>
     </phoneServices>
+```
