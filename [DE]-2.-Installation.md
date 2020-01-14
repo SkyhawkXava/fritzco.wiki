@@ -25,8 +25,8 @@ Die Praxis hat gezeigt, dass sowohl "Apache 2" als auch "Microsoft IIS" als Webs
 ### Benötigte Erweiterungen/Module:
 **fritzco** benötigt folgende Erweiterungen/Module:
 * [`php-curl/libcurl`](https://www.php.net/manual/de/book.curl.php) (cURL, URL Request Library/URL transfer library/Client for URLs)
-* [`libxml`](https://www.php.net/manual/de/book.libxml.php) (XML-Manipulation)
-* [`mbstring`](https://www.php.net/manual/de/book.mbstring.php) (Multibyte String)
+* [`php-xml/libxml`](https://www.php.net/manual/de/book.libxml.php) (XML-Manipulation)
+* [`php-mbstring`](https://www.php.net/manual/de/book.mbstring.php) (Multibyte String)
 
 # 2.3 Installation
 
