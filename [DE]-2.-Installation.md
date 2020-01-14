@@ -62,7 +62,7 @@ Die Praxis hat gezeigt, dass sowohl der "Apache 2" als auch der "Microsoft IIS" 
 
 1.  Wenn "PHP" noch nicht installiert ist, dann mit folgenden Befehlen auf der Konsole "PHP" installieren:
 
-    `sudo apt-get update`
+    `sudo apt-get update`  
     `sudo apt-get -y install php-common php-curl php-mbstring php-xml`
 
 1.  Prüfen ob die "PHP"-Erweiterungen/-Module `mbstring` und `libcurl` bereits installiert sind. Zum Beispiel mit den nachfolgenden Konsolenbefehlen:  
@@ -118,9 +118,9 @@ Die Praxis hat gezeigt, dass sowohl der "Apache 2" als auch der "Microsoft IIS" 
 
 1.  Diesem Benutzer auf alle Unterordner und Dateien Leserechte und für die Unterordner `./books/` und `./log/` zusätzlich Schreibrechte mit nachfolgenden Konsolenbefehlen zuweisen.
 
-     `sudo chown -R www-data:wwwdata /var/www/html/fritzco`
-     `sudo chmod -R 544 /var/www/html/fritzco`
-     `sudo chmod -R 744 /var/www/html/fritzco/books`
+     `sudo chown -R www-data:wwwdata /var/www/html/fritzco`  
+     `sudo chmod -R 544 /var/www/html/fritzco`  
+     `sudo chmod -R 744 /var/www/html/fritzco/books`  
      `sudo chmod -R 744 /var/www/html/fritzco/log`
 
 1.  Konfiguration in den Konfigurationsdateien im Unterordner `./config/` vornehmen.
