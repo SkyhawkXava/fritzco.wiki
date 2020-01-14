@@ -161,7 +161,7 @@ Die Praxis hat gezeigt, dass sowohl der "Apache 2" als auch der "Microsoft IIS" 
     *   Zeile 915: `extension = "%programfiles%\PHP\ext\php_curl.dll"`
     *   Zeile 924: `extension = "%programfiles%\PHP\ext\php_mbstring.dll"`
 
-1.  Datei speichern (üblicher weise mit `[STRG]`+`[S]` und den Editor schließen.
+1.  Datei speichern (üblicherweise mit `[STRG]`+`[S]` und den Editor schließen.
 
 1.  Mit dem "Explorer" das "Root"-Verzeichnis `C:\inetpub\wwwroot` des Webservers öffnen.
     1.  Die Tasten `[Windows-Taste]`+`[E]` gleichzeitig drücken.
