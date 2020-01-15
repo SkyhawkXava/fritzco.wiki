@@ -14,7 +14,7 @@
 
 
 # 3. Konfiguration
-Die Konfiguration erfolgt über `inc.php` Dateien im Unterordner `config` des **fritzco** Verzeichnisses. Dabei gibt es eine generelle modulübergreifende Konfigurationsdatei sowie für jedes Modul eine Separate mit den modulspezifischen Einstellungen.
+Die Konfiguration erfolgt über `inc.php` Dateien im Unterordner `config` des **fritzco** Verzeichnisses. Dabei gibt es eine generelle modulübergreifende Konfigurationsdatei sowie für jedes Modul eine separate mit den modulspezifischen Einstellungen.
 
 Der Inhalt der Konfigurationsdateien wird in PHP notiert. Die Optionen werden per Variablen und Konstanten definiert.
 
